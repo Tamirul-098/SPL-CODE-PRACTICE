@@ -3,10 +3,9 @@
 int main() {
    
     char str[345];
-    char word[456];
     printf("Enter a sentence: ");
-    gets(str);
-    printf("Enter a word: ");
+    //gets(str);
+   // printf("Enter a word: ");
 
     gets(word);
 
@@ -14,17 +13,19 @@ int main() {
     
 
     for (int i = 0; str[i] != '\0'; i++) {
-        int match = 1;
+        int found = 1;
         for (int j = 0;str[j] != '\0'; j++) {
 
-            if (str[i + j] != word[j]) {
-                match = 0;
+            if (str[i]==(str[i]>='a'|| str[i]<='z')) {
+                found = 0;
                 break;
             }
         }
-        if (match == 1) {
+        if (found == 1) {
             count++;
         }
+
+        printf("%c  :%d" ,str [i],count);
     }
     return 0;
 
